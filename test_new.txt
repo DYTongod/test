@@ -1,0 +1,9 @@
+git clone https://github.com/DYTongod/test.git
+cd test
+# 新建文件
+echo "这是我新建的测试文件" > test.txt
+# 提交到本地仓库
+git add test.txt
+git commit -m "新建test.txt文件"
+# 推送到GitHub
+git push -u origin main
