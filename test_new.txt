@@ -1,8 +1,0 @@
-# 进入仓库目录
-cd test
-# 编辑文件（Windows用notepad，Mac用vim）
-vim test.txt
-# 提交修改
-git add test.txt
-git commit -m "修改test.txt内容"
-git push -u origin main
